@@ -1,6 +1,8 @@
-**Oxygen Not Included: Svenska**
+### Oxygen Not Included: Svenska
 
-Svensk översättning för Oxygen Not Included
+#### Svensk översättning för Oxygen Not Included ####
+
+***
 
 Hämta den senaste släppta översättningen via: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1387598596)
 
